@@ -1,0 +1,33 @@
+body {
+	background-color: #e6f4ff;
+}
+
+#locate-input,
+#send-button {
+	box-sizing: border-box;
+	min-height: 48px;
+	font: inherit;
+}
+
+#locate-input {
+	width: min(100%, 24rem);
+	padding: 0.75rem;
+	border: 1px solid #808080;
+	border-radius: 0.5rem;
+}
+
+#send-button {
+	min-width: 5.5rem;
+	padding: 0.75rem 1rem;
+	cursor: pointer;
+}
+
+@media (max-width: 360px) {
+	#locate-input {
+		width: 100%;
+	}
+
+	#send-button {
+		width: 100%;
+	}
+}
