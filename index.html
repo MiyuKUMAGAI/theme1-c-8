@@ -13,6 +13,20 @@
 			<h2 id="report-heading">故障した機器を報告</h2>
 			<label for="locate-input">故障した機器のある教室</label>
 			<div>
+				<label for="machine-type">機械の種類</label>
+				<select id="machine-type">
+					<option value="" selected disabled>選択してください</option>
+					<option value="パソコン">パソコン</option>
+					<option value="モニター">モニター</option>
+					<option value="マウス">マウス</option>
+					<option value="キーボード">キーボード</option>
+					<option value="ヘッドホン">ヘッドホン</option>
+					<option value="その他">その他</option>
+				</select>
+				<label for="issue-details">不具合の内容</label>
+				<textarea id="issue-details" rows="3" placeholder="例：電源が入らない"></textarea>
+			</div>
+			<div>
 				<input id="locate-input" type="text" placeholder="例：1年1組" autocomplete="off">
 				<button id="send-button" type="button">送信</button>
 			</div>
