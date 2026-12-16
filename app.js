@@ -10,16 +10,18 @@ if (sendButton && locateInput && brokenList) {
 			return;
 		}
 
-		const listItem = document.createElement("li");
-		const itemDetails = [locateInput.value];
-		if (machineType && machineType.value) {
-			itemDetails.push(machineType.value);
+		const tableRow = document.createElement("tr");
+		const reportValues = [
+			locateInput.value,
+			machineType ? machineType.value : "",
+			issueDetails ? issueDetails.value : "",
+		];
+		for (const value of reportValues) {
+			const cell = document.createElement("td");
+			cell.textContent = value;
+			tableRow.appendChild(cell);
 		}
-		if (issueDetails && issueDetails.value.trim()) {
-			itemDetails.push(issueDetails.value);
-		}
-		listItem.textContent = itemDetails.join(" - ");
-		brokenList.appendChild(listItem);
+		brokenList.appendChild(tableRow);
 		locateInput.value = "";
 		if (machineType) {
 			machineType.selectedIndex = 0;
