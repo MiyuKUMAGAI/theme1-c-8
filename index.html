@@ -13,6 +13,9 @@
 			<h2 id="report-heading">故障した機器を報告</h2>
 			<label for="locate-input">故障した機器のある教室</label>
 			<div>
+				<input id="locate-input" type="text" placeholder="例：1年1組" autocomplete="off">
+			</div>
+			<div>
 				<label for="machine-type">機械の種類</label>
 				<select id="machine-type">
 					<option value="" selected disabled>選択してください</option>
@@ -27,7 +30,6 @@
 				<textarea id="issue-details" rows="3" placeholder="例：電源が入らない"></textarea>
 			</div>
 			<div>
-				<input id="locate-input" type="text" placeholder="例：1年1組" autocomplete="off">
 				<button id="send-button" type="button">送信</button>
 			</div>
 		</section>
