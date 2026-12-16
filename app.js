@@ -7,5 +7,6 @@ if (sendButton && locateInput && brokenList) {
 		const listItem = document.createElement("li");
 		listItem.textContent = locateInput.value;
 		brokenList.appendChild(listItem);
+		locateInput.value = "";
 	});
 }
