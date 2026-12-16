@@ -8,6 +8,20 @@
 </head>
 <body>
 	<h1>きかいのSOS</h1>
+	<main>
+		<section aria-labelledby="report-heading">
+			<h2 id="report-heading">故障した機器を報告</h2>
+			<label for="locate-input">故障した機器のある教室</label>
+			<div>
+				<input id="locate-input" type="text" placeholder="例：1年1組" autocomplete="off">
+				<button id="send-button" type="button">送信</button>
+			</div>
+		</section>
+		<section aria-labelledby="list-heading">
+			<h2 id="list-heading">故障個所一覧</h2>
+			<ul id="broken-list"></ul>
+		</section>
+	</main>
 	<script src="app.js"></script>
 </body>
 </html>
