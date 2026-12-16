@@ -1,0 +1,11 @@
+const sendButton = document.getElementById("send-button");
+const locateInput = document.getElementById("locate-input");
+const brokenList = document.getElementById("broken-list");
+
+if (sendButton && locateInput && brokenList) {
+	sendButton.addEventListener("click", () => {
+		const listItem = document.createElement("li");
+		listItem.textContent = locateInput.value;
+		brokenList.appendChild(listItem);
+	});
+}
