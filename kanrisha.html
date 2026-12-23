@@ -11,23 +11,32 @@
 	<main>
 		<section aria-labelledby="list-heading">
 			<h2 id="list-heading">故障個所一覧</h2>
-			<table style="width: 100%; table-layout: fixed;">
-				<colgroup>
-					<col style="width: 18%;">
-					<col style="width: 20%;">
-					<col style="width: 22%;">
-					<col style="width: 40%;">
-				</colgroup>
+			<table class="admin-report-table">
 				<thead>
 					<tr>
+						<th scope="col">状態</th>
 						<th scope="col">教室</th>
 						<th scope="col">機器番号</th>
 						<th scope="col">機械の種類</th>
 						<th scope="col">不具合の内容</th>
+						<th scope="col">操作</th>
 					</tr>
 				</thead>
-				<tbody id="broken-list" style="overflow-wrap: anywhere;"></tbody>
+				<tbody id="broken-list"></tbody>
 			</table>
+			<template id="broken-row-template">
+				<tr>
+					<td><span class="report-status" data-field="status" data-status="pending">未対応</span></td>
+					<td data-field="classroom"></td>
+					<td data-field="machine-number"></td>
+					<td data-field="machine-type"></td>
+					<td data-field="issue-details"></td>
+					<td>
+						<button type="button" data-action="in-progress">対応中にする</button>
+						<button type="button" data-action="complete">対応済みにする</button>
+					</td>
+				</tr>
+			</template>
 		</section>
 		<p><a href="index.html">報告画面へ戻る</a></p>
 	</main>
