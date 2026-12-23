@@ -1,5 +1,6 @@
 const sendButton = document.getElementById("send-button");
 const locateInput = document.getElementById("locate-input");
+const machineNumber = document.getElementById("machine-number");
 const machineType = document.getElementById("machine-type");
 const issueDetails = document.getElementById("issue-details");
 const brokenList = document.getElementById("broken-list");
@@ -14,6 +15,7 @@ if (sendButton && locateInput && brokenList) {
 		const tableRow = document.createElement("tr");
 		const reportValues = [
 			locateInput.value,
+			machineNumber ? machineNumber.value : "",
 			machineType ? machineType.value : "",
 			issueDetails ? issueDetails.value : "",
 		];
@@ -24,6 +26,9 @@ if (sendButton && locateInput && brokenList) {
 		}
 		brokenList.appendChild(tableRow);
 		locateInput.value = "";
+		if (machineNumber) {
+			machineNumber.value = "";
+		}
 		if (machineType) {
 			machineType.selectedIndex = 0;
 		}
