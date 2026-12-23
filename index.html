@@ -16,6 +16,10 @@
 				<input id="locate-input" type="text" placeholder="例：1年1組 または 206" autocomplete="off">
 			</div>
 			<div>
+				<label for="machine-number">機器番号</label><br>
+				<input id="machine-number" type="text" placeholder="例：jm2010001" autocomplete="off">
+			</div>
+			<div>
 				<label for="machine-type">機械の種類</label><br>
 				<select id="machine-type">
 					<option value="" selected disabled>選択してください</option>
@@ -37,13 +41,15 @@
 			<h2 id="list-heading">故障個所一覧</h2>
 			<table style="width: 100%; table-layout: fixed;">
 				<colgroup>
+					<col style="width: 18%;">
 					<col style="width: 20%;">
-					<col style="width: 25%;">
-					<col style="width: 55%;">
+					<col style="width: 22%;">
+					<col style="width: 40%;">
 				</colgroup>
 				<thead>
 					<tr>
 						<th scope="col">教室</th>
+						<th scope="col">機器番号</th>
 						<th scope="col">機械の種類</th>
 						<th scope="col">不具合の内容</th>
 					</tr>
