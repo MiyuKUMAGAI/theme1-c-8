@@ -3,10 +3,11 @@ const locateInput = document.getElementById("locate-input");
 const machineType = document.getElementById("machine-type");
 const issueDetails = document.getElementById("issue-details");
 const brokenList = document.getElementById("broken-list");
+const sendButtonLabel = sendButton ? sendButton.textContent : "";
 
 if (sendButton && locateInput && brokenList) {
 	sendButton.addEventListener("click", () => {
-		if (locateInput.value.trim() === "") {
+		if (locateInput.value.trim() === "" || sendButton.disabled) {
 			return;
 		}
 
@@ -29,5 +30,11 @@ if (sendButton && locateInput && brokenList) {
 		if (issueDetails) {
 			issueDetails.value = "";
 		}
+		sendButton.disabled = true;
+		sendButton.textContent = "送信しました";
+		setTimeout(() => {
+			sendButton.disabled = false;
+			sendButton.textContent = sendButtonLabel;
+		}, 2000);
 	});
 }
