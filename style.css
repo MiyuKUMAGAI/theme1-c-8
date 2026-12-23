@@ -103,6 +103,7 @@ section[aria-labelledby="report-heading"] > div:has(#machine-type)::after {
 }
 
 #locate-input,
+#machine-number,
 #machine-type,
 #issue-details,
 #send-button {
@@ -112,6 +113,7 @@ section[aria-labelledby="report-heading"] > div:has(#machine-type)::after {
 }
 
 label[for="locate-input"],
+label[for="machine-number"],
 label[for="machine-type"],
 label[for="issue-details"] {
 	display: block;
@@ -136,6 +138,10 @@ label[for="issue-details"] {
 	z-index: 1;
 }
 
+label[for="machine-number"] {
+	padding: 0 0 0.5rem;
+}
+
 label[for="locate-input"] {
 	width: min(100%, 26rem);
 	background-color: #ffffff;
@@ -145,6 +151,7 @@ label[for="locate-input"] {
 }
 
 #machine-type + br,
+label[for="machine-number"] + br,
 label[for="machine-type"] + br,
 label[for="issue-details"] + br {
 	display: none;
@@ -166,7 +173,19 @@ section[aria-labelledby="report-heading"] > div:has(> #locate-input) {
 	box-shadow: 0 3px 12px rgba(31, 41, 55, 0.1);
 }
 
+section[aria-labelledby="report-heading"] > div:has(> #machine-number) {
+	box-sizing: border-box;
+	width: min(100%, 26rem);
+	margin-bottom: var(--report-field-gap);
+	padding: 1rem;
+	background-color: #ffffff;
+	border: 1px solid #808080;
+	border-radius: 0.5rem;
+	box-shadow: 0 3px 12px rgba(31, 41, 55, 0.1);
+}
+
 #locate-input,
+#machine-number,
 #machine-type,
 #issue-details {
 	display: block;
