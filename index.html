@@ -35,9 +35,22 @@
 		</section>
 		<section aria-labelledby="list-heading">
 			<h2 id="list-heading">故障個所一覧</h2>
-			<table>
+			<table style="width: 100%; table-layout: fixed;">
+				<colgroup>
+					<col style="width: 20%;">
+					<col style="width: 25%;">
+					<col style="width: 55%;">
+				</colgroup>
 				<thead>
 					<tr>
+						<th scope="col">教室</th>
+						<th scope="col">機械の種類</th>
+						<th scope="col">不具合の内容</th>
+					</tr>
+				</thead>
+				<tbody id="broken-list" style="overflow-wrap: anywhere;"></tbody>
+			</table>
+		</section>
 		<dialog id="send-complete-dialog" aria-labelledby="send-complete-heading">
 			<h2 id="send-complete-heading">送信完了</h2>
 			<p>故障の報告を送信しました。</p>
@@ -45,14 +58,6 @@
 				<button type="submit">閉じる</button>
 			</form>
 		</dialog>
-						<th scope="col">教室</th>
-						<th scope="col">機械の種類</th>
-						<th scope="col">不具合の内容</th>
-					</tr>
-				</thead>
-				<tbody id="broken-list"></tbody>
-			</table>
-		</section>
 	</main>
 	<script src="app.js"></script>
 </body>
