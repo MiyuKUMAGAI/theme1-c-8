@@ -288,6 +288,77 @@ section[aria-labelledby="report-heading"] > div:has(> #send-button) {
 	line-height: 1;
 }
 
+@media (max-width: 640px) {
+	.admin-report-table,
+	.admin-report-table tbody {
+		display: block;
+		width: 100%;
+	}
+
+	.admin-report-table thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+
+	.admin-report-table tbody tr {
+		display: block;
+		padding: 0.5rem 0;
+		border-bottom: 1px solid #d5deeb;
+	}
+
+	.admin-report-table tbody td {
+		display: grid;
+		grid-template-columns: 5.5rem minmax(0, 1fr);
+		gap: 0.5rem;
+		padding: 0.35rem 0;
+		text-align: left;
+		vertical-align: top;
+		overflow-wrap: anywhere;
+	}
+
+	.admin-report-table tbody td::before {
+		font-weight: 700;
+		color: #355779;
+	}
+
+	.admin-report-table tbody td:nth-child(1)::before {
+		content: "状態";
+	}
+
+	.admin-report-table tbody td:nth-child(2)::before {
+		content: "教室";
+	}
+
+	.admin-report-table tbody td:nth-child(3)::before {
+		content: "機器番号";
+	}
+
+	.admin-report-table tbody td:nth-child(4)::before {
+		content: "機械の種類";
+	}
+
+	.admin-report-table tbody td:nth-child(5)::before {
+		content: "不具合の内容";
+	}
+
+	.admin-report-table tbody td:nth-child(6)::before {
+		content: "操作";
+	}
+
+	.admin-report-table tbody td:nth-child(6) button {
+		grid-column: 2;
+		width: 100%;
+		max-width: 100%;
+	}
+}
+
 @media (max-width: 360px) {
 	label[for="locate-input"],
 	label[for="machine-type"],
