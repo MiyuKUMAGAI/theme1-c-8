@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>きかいのSOS - 管理者用</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1>きかいのSOS</h1>
+	<main>
+		<section aria-labelledby="list-heading">
+			<h2 id="list-heading">故障個所一覧</h2>
+			<table style="width: 100%; table-layout: fixed;">
+				<colgroup>
+					<col style="width: 18%;">
+					<col style="width: 20%;">
+					<col style="width: 22%;">
+					<col style="width: 40%;">
+				</colgroup>
+				<thead>
+					<tr>
+						<th scope="col">教室</th>
+						<th scope="col">機器番号</th>
+						<th scope="col">機械の種類</th>
+						<th scope="col">不具合の内容</th>
+					</tr>
+				</thead>
+				<tbody id="broken-list" style="overflow-wrap: anywhere;"></tbody>
+			</table>
+		</section>
+		<p><a href="index.html">報告画面へ戻る</a></p>
+	</main>
+	<script src="app.js"></script>
+</body>
+</html>
